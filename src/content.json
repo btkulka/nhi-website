@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-26T04:09:36.841Z",
-  "content_hash": "b2086c6330f21feeef3d6bfe839f50b6e684b670a7ac769b3dc5822265852890",
+  "generated_at": "2026-12-14T16:06:32.537Z",
+  "content_hash": "9762193ae84fcd4f8f7b6923fe8d64bc1220f0b1d6f51c24c259fe2244062df4",
   "version": "0.2.0",
   "artist": {
     "name": "nhi",
     "city": "austin · tx",
     "tagline": "patient music for patient listeners",
-    "transmission": 8
+    "transmission": 9
   },
   "links": [
     {
@@ -42,26 +42,41 @@
     }
   ],
   "now_playing": {
-    "slug": "making-money-solo",
-    "title": "making money solo",
+    "slug": "just-remember-me",
+    "title": "just remember me",
     "type": "original",
     "tag": "original",
     "credit": "",
-    "art": "/releases/making-money-solo/cover.jpg?v=591c0e7f",
-    "trackUrl": "https://soundcloud.com/nhi-dj/making-money-solo",
+    "art": "/releases/just-remember-me/cover.jpg?v=1ddeb367",
+    "trackUrl": "https://soundcloud.com/nhi-dj/just-remember-me",
     "video": {
-      "src": "/releases/making-money-solo/canvas.mp4?v=4da47417",
-      "poster": "/releases/making-money-solo/cover.jpg?v=591c0e7f",
+      "src": "/releases/just-remember-me/canvas.mp4?v=8f78e428",
+      "poster": "/releases/just-remember-me/cover.jpg?v=1ddeb367",
       "width": null,
       "height": null
     },
     "embed": {
       "provider": "soundcloud",
-      "url": "https://soundcloud.com/nhi-dj/making-money-solo"
+      "url": "https://soundcloud.com/nhi-dj/just-remember-me"
     },
     "src": null
   },
   "releases": [
+    {
+      "slug": "just-remember-me",
+      "title": "just remember me",
+      "type": "original",
+      "tag": "original",
+      "credit": "",
+      "date": "2026-12-11",
+      "art": "/releases/just-remember-me/cover.jpg?v=1ddeb367",
+      "links": {
+        "smart_link": "https://distrokid.com/hyperfollow/nhi5/just-remember-me",
+        "apple_music": "https://music.apple.com/us/album/just-remember-me/6831545639?i=6831545640",
+        "spotify": "https://open.spotify.com/track/7FsaOkwjnU8urSJOMVYoSB",
+        "soundcloud": "https://soundcloud.com/nhi-dj/just-remember-me"
+      }
+    },
     {
       "slug": "making-money-solo",
       "title": "making money solo",
@@ -176,9 +191,5 @@
       }
     }
   ],
-  "next": {
-    "title": "just remember me",
-    "type": "original",
-    "date": "2026-12-11"
-  }
+  "next": null
 }
